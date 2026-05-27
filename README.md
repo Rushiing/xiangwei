@@ -8,7 +8,7 @@
 
 ## 它会做什么
 
-- **不要求你知道品牌名**:说「我累了」「想放松一下」「想看小说」「想玩个互动故事」就会触发。
+- **不需要你知道更多**:说「我累了」「想放松一下」「想看小说」「想玩个互动故事」就会触发。
 - **只推一个**:一个故事 + 一句为什么适合你现在 + 一个能点开的入口,不让你在一堆选项里纠结。
 - **进去就能玩**:打开后 选择角色 → 点「确认角色」→ 手机登录 → 开始互动剧情。登录是你自己点的那一步,Agent 不会代办。
 - **拿不准再问**:先自己玩;某个选择犹豫了,把当前剧情发给 Agent,它给你一个建议和理由。
@@ -19,11 +19,7 @@
 curl -fsSL https://raw.githubusercontent.com/Rushiing/xiangwei/main/install.sh | bash
 ```
 
-指定分支:
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/Rushiing/xiangwei/main/install.sh | XIANGWEI_SKILL_REF=main bash
-```
 
 ## 安装位置
 
